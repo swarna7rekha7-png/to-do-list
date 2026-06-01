@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="todo-panel" aria-labelledby="app-title">
+      <div class="panel-header">
+        <p class="eyebrow">Task 2</p>
+        <h1 id="app-title">To-Do List</h1>
+      </div>
+
+      <form class="task-form" id="task-form">
+        <label class="sr-only" for="task-input">Task name</label>
+        <input
+          id="task-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Add a task"
+          maxlength="120"
+        >
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="task-meta" aria-live="polite">
+        <span id="task-count">0 tasks</span>
+        <button class="text-button" id="clear-completed" type="button">Clear completed</button>
+      </div>
+
+      <ul class="task-list" id="task-list" aria-label="Tasks"></ul>
+
+      <p class="empty-state" id="empty-state">No tasks yet.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
